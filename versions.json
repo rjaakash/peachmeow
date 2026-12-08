@@ -4,7 +4,7 @@
       "patches": "v2.5.0"
     },
     "pre-release": {
-      "patches": "v2.6.0-dev.4"
+      "patches": "v2.6.0-dev.6"
     }
   },
   "RookieEnough/De-Vanced": {
