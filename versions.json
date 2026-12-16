@@ -1,4 +1,9 @@
 {
+  "MorpheApp/morphe-patches": {
+    "latest": {
+      "patches": "v2.6.0"
+    }
+  },
   "RookieEnough/De-Vanced": {
     "latest": {
       "patches": "v1.6.6"
